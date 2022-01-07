@@ -10,3 +10,6 @@ In this case, you just need two methods of this library: (there are 4 at all!)
 **First of all**: [Create `ZarinClient`](ZarinClient).
 
 **Then call methods**: [Send payment request](PaymentRequest) and [Verify a payment](VerifyPayment)
+
+## Web Application
+[Read about usage in a Web Application](WebApplication)
